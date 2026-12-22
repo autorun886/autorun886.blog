@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>http://www.autorun.top/post/libdexhelper-static-analysis.html</loc>
+    <loc>http://www.autorun.top/post/ijiami-frida-bypass.html</loc>
     
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-22</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>http://www.autorun.top/post/ijiami-frida-bypass.html</loc>
+    <loc>http://www.autorun.top/post/libdexhelper-static-analysis.html</loc>
     
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-22</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -22,7 +22,7 @@
   <url>
     <loc>http://www.autorun.top/flowcharts/libDexHelper_callchain/README.html</loc>
     
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-11-03</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -31,7 +31,7 @@
   <url>
     <loc>http://www.autorun.top/flowcharts/libDexHelper_init_proc/README.html</loc>
     
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-11-03</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -40,31 +40,17 @@
 
   <url>
     <loc>http://www.autorun.top/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
-  <url>
-    <loc>http://www.autorun.top/tags/Android/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.autorun.top/tags/%E5%8A%A0%E5%9B%BA/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
 
   
   <url>
-    <loc>http://www.autorun.top/categories/%E5%AE%89%E5%8D%93%E9%80%86%E5%90%91/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>http://www.autorun.top/categories/%E9%80%86%E5%90%91/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
