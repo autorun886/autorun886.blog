@@ -1676,3 +1676,124 @@ body:not(:has(#body-wrap.post)) #content-inner.layout {
     width: calc(100% - 36px);
   }
 }
+
+/* Two visual editions share the same reading geometry and controls. */
+#visual-style-toggle {
+  flex: 0 0 auto;
+  margin-inline: 8px 16px;
+  padding: 6px 12px;
+  border: 1px solid var(--blog-rule);
+  border-radius: 20px;
+  background: var(--blog-surface);
+  color: var(--blog-ink);
+  font: 13px/1.5 var(--blog-body-font);
+  cursor: pointer;
+}
+html:has(#body-wrap.post)[data-visual-style="paper"] {
+  --blog-ground: #eeeae1;
+  --blog-surface: #fffdf6;
+  --blog-ink: #37352f;
+  --blog-heading: #292820;
+  --blog-muted: #716b5e;
+  --blog-rule: #d9d1bf;
+  --blog-accent: #8b593b;
+}
+html:has(#body-wrap.post)[data-visual-style="paper"][data-theme="dark"] {
+  --blog-ground: #201f1b;
+  --blog-surface: #2a2822;
+  --blog-ink: #e4dfd0;
+  --blog-heading: #f4edda;
+  --blog-muted: #bdb49f;
+  --blog-rule: #494437;
+  --blog-accent: #dbb083;
+}
+[data-visual-style="paper"] #body-wrap.post {
+  background-color: var(--blog-ground);
+  background-image: repeating-linear-gradient(0deg, transparent 0 3px, rgba(120,100,60,.025) 3px 4px);
+}
+[data-visual-style="paper"] .post :is(#research-title, .post-title, #article-container h2, .recent-posts-heading h2) {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'SimSun', serif !important;
+}
+[data-visual-style="paper"] #post {
+  padding: 36px clamp(16px, 3vw, 40px) !important;
+  box-sizing: content-box;
+  max-width: calc(100% - 80px);
+  border: 1px solid var(--blog-rule);
+  background: var(--blog-surface);
+  box-shadow: 5px 6px 0 -1px var(--blog-ground), 5px 6px 0 0 var(--blog-rule);
+}
+[data-visual-style="paper"] .post #recent-posts .recent-post-item {
+  border-radius: 2px !important;
+  box-shadow: 3px 3px 0 var(--blog-rule) !important;
+}
+html:has(#body-wrap.post)[data-visual-style="cartoon"] {
+  --blog-ground: #f1eefb;
+  --blog-surface: #fffefb;
+  --blog-ink: #343449;
+  --blog-heading: #303044;
+  --blog-muted: #6a657e;
+  --blog-rule: #b7afd3;
+  --blog-accent: #7560c5;
+}
+html:has(#body-wrap.post)[data-visual-style="cartoon"][data-theme="dark"] {
+  --blog-ground: #1d1c2b;
+  --blog-surface: #29273c;
+  --blog-ink: #e5e0f5;
+  --blog-heading: #f5edff;
+  --blog-muted: #bdb3d1;
+  --blog-rule: #5b5278;
+  --blog-accent: #bfa4ff;
+}
+[data-visual-style="cartoon"] .post #page-header.research-header {
+  border-bottom: 2px solid var(--blog-rule);
+  border-radius: 0 0 48px 48px;
+  background-image: radial-gradient(circle at 85% 30%, rgba(194,166,245,.22), transparent 35%);
+}
+[data-visual-style="cartoon"] .post #recent-posts .recent-post-item {
+  border: 2px solid var(--blog-rule);
+  border-radius: 26px !important;
+  box-shadow: 4px 5px 0 var(--blog-rule) !important;
+  transition: transform .2s ease;
+}
+[data-visual-style="cartoon"] .post #recent-posts .recent-post-item:hover {
+  transform: translateY(-3px) rotate(-.25deg) !important;
+}
+[data-visual-style="cartoon"] #post {
+  position: relative;
+  padding: 32px clamp(16px, 3vw, 40px) !important;
+  box-sizing: content-box;
+  max-width: calc(100% - 80px);
+  border: 2px solid var(--blog-rule);
+  border-radius: 32px;
+  background: var(--blog-surface);
+}
+[data-visual-style="cartoon"] #post::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -7px;
+  border: 2px dashed var(--blog-rule);
+  border-radius: 40px;
+  animation: reading-halo 5s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes reading-halo {
+  0%,100% { opacity: .35; transform: translateY(0); }
+  50% { opacity: .7; transform: translateY(-3px); }
+}
+[data-visual-style] .post #page-header #nav {
+  background: var(--blog-surface) !important;
+}
+[data-visual-style] .post #page-header #nav :is(a, .site-page, .site-name) {
+  color: var(--blog-heading) !important;
+}
+[data-visual-style] .post #recent-posts .recent-post-item:hover {
+  background: var(--blog-surface) !important;
+}
+@media(max-width:768px) {
+  #visual-style-toggle { margin-inline: 4px; padding: 5px 8px; }
+  [data-visual-style] #post { max-width: calc(100% - 32px); }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-visual-style="cartoon"] #post::before { animation: none; }
+}
